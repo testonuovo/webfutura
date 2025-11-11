@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebFutura — Pizzeria Demo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff8f0;
+      color: #333;
+    }
+    header {
+      background-color: #b22222;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+    }
+    nav {
+      background-color: #8b0000;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      text-align: center;
+    }
+    .hero {
+      background: url('https://cdn.pixabay.com/photo/2017/12/09/08/18/pizza-3007395_1280.jpg') center/cover no-repeat;
+      border-radius: 20px;
+      color: white;
+      padding: 100px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .hero h2 {
+      font-size: 2.5em;
+      text-shadow: 2px 2px 8px #000;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      background-color: #ff4500;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1.2em;
+      transition: 0.3s;
+    }
+    .button:hover {
+      background-color: #e63900;
+    }
+    .menu {
+      margin-top: 50px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .menu-item {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.2s;
+    }
+    .menu-item:hover {
+      transform: translateY(-5px);
+    }
+    .menu-item img {
+      width: 100%;
+      border-radius: 12px;
+    }
+    footer {
+      margin-top: 60px;
+      background-color: #b22222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍕 WebFutura Pizzeria</h1>
+    <p>Il gusto autentico della tradizione italiana</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">Ordina</a>
+    <a href="#">Contatti</a>
+  </nav>
+
+  <main>
+    <div class="hero">
+      <h2>Pizza come una volta, con passione e qualità</h2>
+      <a href="#" class="button">Ordina Ora</a>
+    </div>
+
+    <section class="menu">
+      <div class="menu-item">
+        <img src="https://cdn.pixabay.com/photo/2017/12/09/08/18/pizza-3007395_1280.jpg" alt="Pizza Margherita">
+        <h3>Pizza Margherita</h3>
+        <p>Pomodoro, mozzarella, basilico fresco.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://cdn.pixabay.com/photo/2016/02/19/11/19/pizza-1209748_1280.jpg" alt="Pizza Diavola">
+        <h3>Pizza Diavola</h3>
+        <p>Salame piccante, mozzarella e pomodoro.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://cdn.pixabay.com/photo/2016/02/19/11/44/pizza-1210037_1280.jpg" alt="Pizza Quattro Formaggi">
+        <h3>Pizza Quattro Formaggi</h3>
+        <p>Mozzarella, gorgonzola, fontina e parmigiano.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 WebFutura Pizzeria — Realizzato da <strong>Maestro</strong> 🍕
+  </footer>
+</body>
+</html>
